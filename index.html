@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ouarzazate Bus Tracker</title>
+
+    <!-- PWA / Mobile Capable -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#3498db">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="assets/logo.png">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <div id="landing-screen">
+        <div class="night-background">
+            <div class="light-particle p1"></div>
+            <div class="light-particle p2"></div>
+            <div class="light-particle p3"></div>
+            <div class="light-particle p4"></div>
+        </div>
+
+        <div class="grid-lines">
+            <div class="line vertical v1"></div>
+            <div class="line vertical v2"></div>
+            <div class="line horizontal h1"></div>
+            <div class="line horizontal h2"></div>
+        </div>
+
+        <div class="logo-container">
+            <svg class="text-svg" viewBox="0 0 600 100">
+                <!-- "Bus" in Bold -->
+                <text x="50" y="70" class="draw-text bus-text">Bus</text>
+                <!-- "Tracker" in Light -->
+                <text x="200" y="70" class="draw-text tracker-text">Tracker</text>
+            </svg>
+            <div class="underline-glow"></div>
+            <div class="tech-icon"><i class="fas fa-map-marker-alt"></i></div>
+        </div>
+    </div>
+
+    <div id="app"></div>
+
+    <!-- JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <!-- Supabase JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
